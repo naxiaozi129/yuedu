@@ -1,0 +1,8 @@
+{
+  "name": "阅读搭子",
+  "description": "专为孩子设计的启发式AI阅读伙伴。通过高智能Socratic追问倾听、分层导读、角色扮演、智趣续写和读写联动，引导孩子自己想明白，陪伴孩子深度阅读！",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
